@@ -1,0 +1,19 @@
+data:
+  url: https://www.kaggle.com/api/v1/datasets/download/saurav9786/real-time-advertisers-auction
+  member: Dataset.csv
+  file: data/auction.csv
+  sha256: e5ede06f2f4bf8d462d50e488839ecb549f79a778a5808d2cefb89fd29d369e8
+
+# Minimum prices, in income for 1,000 ad views. The file does not name its currency; dollars are assumed.
+step: 0.05            # size of one price step
+steps: 200            # prices above step x steps share the last step
+highest: 5.0          # do not consider a minimum above this
+test_from: 2019-06-22 # choose minimums on the days before, check them on the days from here
+show_headroom: [0.1, 0.25, 0.5, 1.0] # assumed: how much more buyers would have paid
+most_lost: 0.10       # never plan for more than 10% of a website's ads to go unsold
+
+busy: 5000            # compare ad spaces with at least this many views
+
+alarm:
+  limit: 0.35         # ring when income is this far below expected
+  trials: [0.3, 0.5, 0.7]
