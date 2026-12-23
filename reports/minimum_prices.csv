@@ -1,0 +1,9 @@
+set_for_each,assumed_headroom_%,places,places_with_a_minimum,change_on_early_days_%,change_on_later_days_%,later_days_if_nobody_pays_more_%
+website,10,10,0,0.0,0.0,0.0
+website,25,10,0,0.0,0.0,0.0
+website,50,10,6,0.01,0.0,-0.05
+website,100,10,8,0.26,0.09,-1.9
+ad space,10,124,10,0.0,0.0,-0.0
+ad space,25,124,20,0.01,-0.1,-0.27
+ad space,50,124,73,0.1,-0.17,-1.12
+ad space,100,124,95,1.64,0.95,-7.6

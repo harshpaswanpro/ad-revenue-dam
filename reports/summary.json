@@ -1,0 +1,445 @@
+{
+  "checks": {
+    "rows": 567291,
+    "negative_income": 1,
+    "no_views": 189538,
+    "income_without_views": 1,
+    "seen_more_than_measured": 2184,
+    "odd_view_counts": 0,
+    "revenue_shares": 1,
+    "income_left_out": -0.1538
+  },
+  "sites": [
+    {
+      "site": 349,
+      "views": 3687206,
+      "income": 7543.9258,
+      "price": 2.046,
+      "unpaid": 493648
+    },
+    {
+      "site": 351,
+      "views": 2704530,
+      "income": 6059.6534,
+      "price": 2.2406,
+      "unpaid": 200024
+    },
+    {
+      "site": 345,
+      "views": 2137770,
+      "income": 5450.2428,
+      "price": 2.5495,
+      "unpaid": 194500
+    },
+    {
+      "site": 346,
+      "views": 2411468,
+      "income": 4770.9366,
+      "price": 1.9784,
+      "unpaid": 26426
+    },
+    {
+      "site": 343,
+      "views": 1970402,
+      "income": 4638.6938,
+      "price": 2.3542,
+      "unpaid": 9582
+    },
+    {
+      "site": 350,
+      "views": 3390220,
+      "income": 4058.3534,
+      "price": 1.1971,
+      "unpaid": 12490
+    },
+    {
+      "site": 347,
+      "views": 722034,
+      "income": 2698.2898,
+      "price": 3.7371,
+      "unpaid": 253990
+    },
+    {
+      "site": 342,
+      "views": 780056,
+      "income": 2231.5226,
+      "price": 2.8607,
+      "unpaid": 0
+    },
+    {
+      "site": 344,
+      "views": 930234,
+      "income": 1943.125,
+      "price": 2.0889,
+      "unpaid": 0
+    },
+    {
+      "site": 348,
+      "views": 368830,
+      "income": 168.5298,
+      "price": 0.4569,
+      "unpaid": 158994
+    }
+  ],
+  "buyers": [
+    {
+      "buyer": 79,
+      "views": 13355212,
+      "income": 29041.9402,
+      "share": 73.4063
+    },
+    {
+      "buyer": 16,
+      "views": 1014464,
+      "income": 4611.8754,
+      "share": 11.657
+    },
+    {
+      "buyer": 88,
+      "views": 871472,
+      "income": 1306.4286,
+      "share": 3.3021
+    },
+    {
+      "buyer": 8,
+      "views": 531210,
+      "income": 1204.0162,
+      "share": 3.0433
+    },
+    {
+      "buyer": 2634,
+      "views": 514380,
+      "income": 869.509,
+      "share": 2.1978
+    },
+    {
+      "buyer": 97,
+      "views": 591886,
+      "income": 766.9524,
+      "share": 1.9385
+    },
+    {
+      "buyer": 90,
+      "views": 271314,
+      "income": 760.7848,
+      "share": 1.923
+    },
+    {
+      "buyer": 96,
+      "views": 299830,
+      "income": 561.1734,
+      "share": 1.4184
+    },
+    {
+      "buyer": 2644,
+      "views": 154012,
+      "income": 231.018,
+      "share": 0.5839
+    },
+    {
+      "buyer": 139,
+      "views": 63340,
+      "income": 209.323,
+      "share": 0.5291
+    },
+    {
+      "buyer": 84,
+      "views": 85976,
+      "income": 0.252,
+      "share": 0.0006
+    }
+  ],
+  "unpaid": {
+    "views": 1349654,
+    "most": 3878.0723
+  },
+  "attention": [
+    {
+      "band": 0,
+      "spaces": 28,
+      "views": 4013846,
+      "price": 1.4545
+    },
+    {
+      "band": 1,
+      "spaces": 33,
+      "views": 5734816,
+      "price": 1.6983
+    },
+    {
+      "band": 2,
+      "spaces": 45,
+      "views": 5239334,
+      "price": 2.3786
+    },
+    {
+      "band": 3,
+      "spaces": 13,
+      "views": 2313500,
+      "price": 4.6488
+    },
+    {
+      "band": 4,
+      "spaces": 9,
+      "views": 451600,
+      "price": 1.7015
+    }
+  ],
+  "attention_by_site": [
+    {
+      "site": 342,
+      "spaces": 11,
+      "match": -0.3424
+    },
+    {
+      "site": 343,
+      "spaces": 11,
+      "match": 0.0699
+    },
+    {
+      "site": 344,
+      "spaces": 14,
+      "match": 0.0397
+    },
+    {
+      "site": 345,
+      "spaces": 12,
+      "match": 0.8112
+    },
+    {
+      "site": 346,
+      "spaces": 14,
+      "match": -0.0896
+    },
+    {
+      "site": 347,
+      "spaces": 9,
+      "match": 0.1913
+    },
+    {
+      "site": 348,
+      "spaces": 8,
+      "match": 0.2389
+    },
+    {
+      "site": 349,
+      "spaces": 14,
+      "match": 0.1353
+    },
+    {
+      "site": 351,
+      "spaces": 12,
+      "match": -0.4977
+    }
+  ],
+  "plans": {
+    "website": [
+      {
+        "headroom": 0.1,
+        "places": 10,
+        "raised": 0,
+        "early": 0.0,
+        "later": 0.0,
+        "later_if_nobody_pays": 0.0,
+        "minimums": {
+          "342": 0.0,
+          "343": 0.0,
+          "344": 0.0,
+          "345": 0.0,
+          "346": 0.0,
+          "347": 0.0,
+          "348": 0.0,
+          "349": 0.0,
+          "350": 0.0,
+          "351": 0.0
+        }
+      },
+      {
+        "headroom": 0.25,
+        "places": 10,
+        "raised": 0,
+        "early": 0.0,
+        "later": 0.0,
+        "later_if_nobody_pays": 0.0,
+        "minimums": {
+          "342": 0.0,
+          "343": 0.0,
+          "344": 0.0,
+          "345": 0.0,
+          "346": 0.0,
+          "347": 0.0,
+          "348": 0.0,
+          "349": 0.0,
+          "350": 0.0,
+          "351": 0.0
+        }
+      },
+      {
+        "headroom": 0.5,
+        "places": 10,
+        "raised": 6,
+        "early": 0.0076,
+        "later": 0.0028,
+        "later_if_nobody_pays": -0.0499,
+        "minimums": {
+          "342": 0.1,
+          "343": 0.1,
+          "344": 0.0,
+          "345": 0.1,
+          "346": 0.0,
+          "347": 0.0,
+          "348": 0.4,
+          "349": 0.1,
+          "350": 0.0,
+          "351": 0.1
+        }
+      },
+      {
+        "headroom": 1.0,
+        "places": 10,
+        "raised": 8,
+        "early": 0.264,
+        "later": 0.0908,
+        "later_if_nobody_pays": -1.9028,
+        "minimums": {
+          "342": 0.15,
+          "343": 0.1,
+          "344": 0.0,
+          "345": 1.7,
+          "346": 0.0,
+          "347": 1.2,
+          "348": 0.55,
+          "349": 0.45,
+          "350": 0.25,
+          "351": 0.2
+        }
+      }
+    ],
+    "ad space": [
+      {
+        "headroom": 0.1,
+        "places": 124,
+        "raised": 10,
+        "early": 0.0001,
+        "later": 0.0002,
+        "later_if_nobody_pays": -0.0024,
+        "minimums": null
+      },
+      {
+        "headroom": 0.25,
+        "places": 124,
+        "raised": 20,
+        "early": 0.0108,
+        "later": -0.1048,
+        "later_if_nobody_pays": -0.271,
+        "minimums": null
+      },
+      {
+        "headroom": 0.5,
+        "places": 124,
+        "raised": 73,
+        "early": 0.097,
+        "later": -0.1672,
+        "later_if_nobody_pays": -1.1218,
+        "minimums": null
+      },
+      {
+        "headroom": 1.0,
+        "places": 124,
+        "raised": 95,
+        "early": 1.6439,
+        "later": 0.9474,
+        "later_if_nobody_pays": -7.5974,
+        "minimums": null
+      }
+    ]
+  },
+  "alarms": [
+    {
+      "site": 345,
+      "day": "2019-06-11",
+      "income": 121.6832,
+      "expected": 211.3962,
+      "ratio": 0.5756
+    },
+    {
+      "site": 342,
+      "day": "2019-06-13",
+      "income": 84.9398,
+      "expected": 146.9001,
+      "ratio": 0.5782
+    },
+    {
+      "site": 345,
+      "day": "2019-06-13",
+      "income": 151.3164,
+      "expected": 268.5364,
+      "ratio": 0.5635
+    },
+    {
+      "site": 342,
+      "day": "2019-06-15",
+      "income": 37.294,
+      "expected": 58.8961,
+      "ratio": 0.6332
+    },
+    {
+      "site": 347,
+      "day": "2019-06-17",
+      "income": 73.7474,
+      "expected": 134.4135,
+      "ratio": 0.5487
+    },
+    {
+      "site": 348,
+      "day": "2019-06-19",
+      "income": 2.6338,
+      "expected": 4.2066,
+      "ratio": 0.6261
+    },
+    {
+      "site": 349,
+      "day": "2019-06-24",
+      "income": 283.0386,
+      "expected": 494.6184,
+      "ratio": 0.5722
+    },
+    {
+      "site": 350,
+      "day": "2019-06-24",
+      "income": 95.5184,
+      "expected": 167.7974,
+      "ratio": 0.5692
+    },
+    {
+      "site": 342,
+      "day": "2019-06-29",
+      "income": 38.3406,
+      "expected": 61.9739,
+      "ratio": 0.6187
+    }
+  ],
+  "trials": [
+    {
+      "limit": 0.35,
+      "drop": 0.3,
+      "days": 230,
+      "caught": 0.4043,
+      "rang_anyway": 9
+    },
+    {
+      "limit": 0.35,
+      "drop": 0.5,
+      "days": 230,
+      "caught": 0.8565,
+      "rang_anyway": 9
+    },
+    {
+      "limit": 0.35,
+      "drop": 0.7,
+      "days": 230,
+      "caught": 0.9913,
+      "rang_anyway": 9
+    }
+  ]
+}
