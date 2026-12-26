@@ -1,5 +1,7 @@
 # Ad revenue dam
 
+> **Where does a publisher's ad money leak?** Not in the minimum price. 1.35 million views earned nothing at all.
+
 [![tests](https://github.com/harshpaswanpro/ad-revenue-dam/actions/workflows/ci.yml/badge.svg)](https://github.com/harshpaswanpro/ad-revenue-dam/actions/workflows/ci.yml)
 
 Where does a publisher's ad money leak away, and can it earn more? I studied **567,291 rows** of real ad income from ten websites with one owner, using SQL. The usual fix, a higher minimum price, turned out to be the wrong place to start.
@@ -74,3 +76,5 @@ The tests plant known answers in made-up data and check that the analysis finds 
 The data is [Real Time Advertisers Auction](https://www.kaggle.com/datasets/saurav9786/real-time-advertisers-auction), shared on Kaggle by Saurav Anand. Its licence is listed as unknown, so the file is [not stored here](data/README.md).
 
 The code is under the MIT License. This is a personal practice project, not connected to any publisher or ad company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
